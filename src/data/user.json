@@ -1,0 +1,30 @@
+{
+  "name": "REFLEJO",
+  "profession": "CREATIVE COOPERATIVE",
+  "links": [
+    {
+      "url": "https://reflejo.cc",
+      "icon": "link",
+      "title": "Website",
+      "description": "Discover our services and browse our recent projects."
+    },
+    {
+      "url": "https://wa.me/message/PHAKWT2QCRLVH1",
+      "icon": "whatsapp-line",
+      "title": "WhatsApp",
+      "description": "Quick questions? Message us on WhatsApp."
+    },
+    {
+      "url": "https://www.instagram.com/reflejo.cc/",
+      "icon": "instagram-line",
+      "title": "Instagram",
+      "description": "See our latest creative work on Instagram."
+    },
+    {
+      "url": "https://www.tiktok.com/@reflejo.cc",
+      "icon": "tiktok-fill",
+      "title": "TikTok",
+      "description": "See our behind-the-scenes on TikTok."
+    }
+  ]
+}
